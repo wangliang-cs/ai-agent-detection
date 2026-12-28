@@ -11,7 +11,7 @@ sys.path.insert(0, str(HERE.parent / "collection"))
 from download_v3 import FILES, RAW, REV, ROOT, verify
 
 OUT = ROOT / "data/processed"
-RESULTS = ROOT / "results"
+RESULTS = ROOT / "results/metrics/aidev_v3"
 DB = ROOT / "data/aidev_v3.duckdb"
 ROWS = dict(repository=2807, pull_request=33596, human_pull_request=6618,
             pr_commits=88576, pr_commit_details=711923)
@@ -95,12 +95,12 @@ def run(staging):
               WITH output AS (FROM read_parquet(?))
               SELECT count(*) FROM ((FROM {table} EXCEPT ALL FROM output)
               UNION ALL (FROM output EXCEPT ALL FROM {table}))""", [str(target)]).fetchall()[0][0], 0)
-        db.sql("FROM excluded_pr ORDER BY pr_id").write_csv(str(RESULTS/"excluded_pr.csv"), header=True)
+        db.sql("FROM excluded_pr ORDER BY pr_id").write_csv(str(OUT/"excluded_pr.csv"), header=True)
         db.sql("FROM paper_check ORDER BY expected DESC").write_csv(str(RESULTS/"paper_check.csv"), header=True)
         db.execute((HERE / "lookup_github.sql").read_text(encoding="utf-8"))
         check("conflicting_pr_urls", scalar("SELECT count(DISTINCT pr_url) FROM conflicting_pr"), 56)
         check("non_conflicting_rows", scalar("SELECT count(*) FROM pr_without_url_conflicts"), 40086)
-        db.sql("FROM conflicting_pr ORDER BY pr_url").write_csv(str(RESULTS/"conflicting_pr.csv"), header=True)
+        db.sql("FROM conflicting_pr ORDER BY pr_url").write_csv(str(OUT/"conflicting_pr.csv"), header=True)
         for label, expected, actual in db.sql("FROM paper_check ORDER BY expected DESC").fetchall():
             print(f"{label}: expected={expected}, observed={actual}")
     tmp.replace(DB)

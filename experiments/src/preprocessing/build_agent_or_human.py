@@ -12,7 +12,7 @@ from features.agent_or_human import extract
 DATA = ROOT / 'data'
 DB = DATA / 'agent_or_human.duckdb'
 OUT = DATA / 'processed' / 'agent_or_human_rq2.parquet'
-REPORT = ROOT / 'results' / 'agent_or_human'
+REPORT = ROOT / 'results/metrics/agent_or_human'
 BASE = list(extract(''))
 EXT = BASE + ['commit_interval_seconds']
 EXPECTED = {'Human_v1':2654096, 'Copilot':27179, 'Claude_Code':141034,

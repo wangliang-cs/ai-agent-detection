@@ -1,5 +1,4 @@
 /data/
-/results/
 /.venv/
 __pycache__/
 *.py[cod]
@@ -7,3 +6,18 @@ __pycache__/
 *.duckdb.*
 *.parquet
 *.ubj
+
+# Track only figures, aggregate metrics and the environment snapshot.
+/results/*
+!/results/figures/
+!/results/metrics/
+!/results/environment.json
+/results/figures/**
+!/results/figures/**/
+!/results/figures/**/*.png
+/results/metrics/**
+!/results/metrics/**/
+!/results/metrics/**/*.csv
+!/results/metrics/**/*.json
+/results/models/
+/results/predictions/

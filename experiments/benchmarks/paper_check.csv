@@ -1,0 +1,7 @@
+source_label,expected,observed
+OpenAI_Codex,21793,21793
+Human,6618,6618
+Copilot,4967,4967
+Devin,4822,4822
+Cursor,1540,1540
+Claude_Code,458,458

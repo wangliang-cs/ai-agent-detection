@@ -1,0 +1,240 @@
+{
+  "doi": "10.5281/zenodo.23069843",
+  "scope": "patch_augmented_eligible",
+  "source_rows": 7838013,
+  "checksums": {
+    "features__fixed15m__feat-v0.4.parquet": "f642312544675b74a35f224ab280c862df9647b63a73868f413243c6b28123e2",
+    "rq2_predictions_xgb_hv1_reduced.parquet": "402ac10739b3e46ebec5c3aa268c2a674f212d9f41013babf8f153422b82cef1"
+  },
+  "features": {
+    "baseline": [
+      "msg_len_chars",
+      "msg_len_lines",
+      "msg_len_words",
+      "msg_has_emoji",
+      "msg_has_url",
+      "msg_has_code_fence",
+      "msg_n_markdown_headers",
+      "msg_n_markdown_bullets",
+      "msg_starts_imperative",
+      "msg_has_conventional_prefix",
+      "files_n_distinct_extensions",
+      "files_code_ratio",
+      "files_config_ratio",
+      "files_docs_ratio",
+      "files_frontend_ratio",
+      "files_lock_ratio",
+      "files_test_ratio",
+      "files_other_ratio",
+      "diff_add_del_ratio",
+      "diff_changes_per_file",
+      "diff_is_single_file",
+      "diff_is_large",
+      "style_n_added_lines",
+      "style_indent_spaces_ratio",
+      "style_indent_tabs_ratio",
+      "style_trailing_ws_ratio",
+      "style_n_identifiers",
+      "style_camelcase_ratio",
+      "style_snake_case_ratio",
+      "style_type_hint_density",
+      "style_docstring_density",
+      "style_whitespace_density",
+      "style_blank_line_ratio",
+      "style_indent_depth_variance",
+      "style_avg_intertoken_spaces",
+      "lex_n_tokens",
+      "lex_n_unique_tokens",
+      "lex_zipf_alpha",
+      "lex_heaps_beta"
+    ],
+    "extended": [
+      "msg_len_chars",
+      "msg_len_lines",
+      "msg_len_words",
+      "msg_has_emoji",
+      "msg_has_url",
+      "msg_has_code_fence",
+      "msg_n_markdown_headers",
+      "msg_n_markdown_bullets",
+      "msg_starts_imperative",
+      "msg_has_conventional_prefix",
+      "files_n_distinct_extensions",
+      "files_code_ratio",
+      "files_config_ratio",
+      "files_docs_ratio",
+      "files_frontend_ratio",
+      "files_lock_ratio",
+      "files_test_ratio",
+      "files_other_ratio",
+      "diff_add_del_ratio",
+      "diff_changes_per_file",
+      "diff_is_single_file",
+      "diff_is_large",
+      "style_n_added_lines",
+      "style_indent_spaces_ratio",
+      "style_indent_tabs_ratio",
+      "style_trailing_ws_ratio",
+      "style_n_identifiers",
+      "style_camelcase_ratio",
+      "style_snake_case_ratio",
+      "style_type_hint_density",
+      "style_docstring_density",
+      "style_whitespace_density",
+      "style_blank_line_ratio",
+      "style_indent_depth_variance",
+      "style_avg_intertoken_spaces",
+      "lex_n_tokens",
+      "lex_n_unique_tokens",
+      "lex_zipf_alpha",
+      "lex_heaps_beta",
+      "commit_interval_seconds"
+    ]
+  },
+  "by_label": [
+    {
+      "source_label": "Human_v1",
+      "n": 2544682
+    },
+    {
+      "source_label": "Claude_Code",
+      "n": 135076
+    },
+    {
+      "source_label": "Copilot",
+      "n": 23500
+    },
+    {
+      "source_label": "Cursor",
+      "n": 1139
+    },
+    {
+      "source_label": "Google_Jules",
+      "n": 297
+    },
+    {
+      "source_label": "Devin",
+      "n": 74
+    }
+  ],
+  "by_fold": [
+    {
+      "outer_fold": 0,
+      "repos": 237,
+      "agent": 31958,
+      "human": 509024,
+      "n": 540982
+    },
+    {
+      "outer_fold": 1,
+      "repos": 246,
+      "agent": 32122,
+      "human": 508840,
+      "n": 540962
+    },
+    {
+      "outer_fold": 2,
+      "repos": 249,
+      "agent": 32126,
+      "human": 508936,
+      "n": 541062
+    },
+    {
+      "outer_fold": 3,
+      "repos": 246,
+      "agent": 31986,
+      "human": 508826,
+      "n": 540812
+    },
+    {
+      "outer_fold": 4,
+      "repos": 248,
+      "agent": 31894,
+      "human": 509056,
+      "n": 540950
+    }
+  ],
+  "by_window": [
+    {
+      "era": "llm",
+      "n": 2509950,
+      "repos": 1224,
+      "first_in_window": 1224,
+      "tied": 276983
+    },
+    {
+      "era": "pre_llm",
+      "n": 2504139,
+      "repos": 1224,
+      "first_in_window": 1224,
+      "tied": 289782
+    },
+    {
+      "era": "agent",
+      "n": 2823857,
+      "repos": 1226,
+      "first_in_window": 1226,
+      "tied": 326309
+    }
+  ],
+  "intervals": [
+    {
+      "y": 0,
+      "n": 2544682,
+      "missing": 1141,
+      "tied": 301829,
+      "median_seconds": 777.0,
+      "maximum": 16026450
+    },
+    {
+      "y": 1,
+      "n": 160086,
+      "missing": 7,
+      "tied": 14504,
+      "median_seconds": 797.0,
+      "maximum": 8586109
+    }
+  ],
+  "missing": {
+    "msg_len_chars": 0,
+    "msg_len_lines": 0,
+    "msg_len_words": 0,
+    "msg_has_emoji": 0,
+    "msg_has_url": 0,
+    "msg_has_code_fence": 0,
+    "msg_n_markdown_headers": 0,
+    "msg_n_markdown_bullets": 0,
+    "msg_starts_imperative": 0,
+    "msg_has_conventional_prefix": 0,
+    "files_n_distinct_extensions": 0,
+    "files_code_ratio": 0,
+    "files_config_ratio": 0,
+    "files_docs_ratio": 0,
+    "files_frontend_ratio": 0,
+    "files_lock_ratio": 0,
+    "files_test_ratio": 0,
+    "files_other_ratio": 0,
+    "diff_add_del_ratio": 0,
+    "diff_changes_per_file": 0,
+    "diff_is_single_file": 0,
+    "diff_is_large": 0,
+    "style_n_added_lines": 0,
+    "style_indent_spaces_ratio": 0,
+    "style_indent_tabs_ratio": 0,
+    "style_trailing_ws_ratio": 0,
+    "style_n_identifiers": 0,
+    "style_camelcase_ratio": 0,
+    "style_snake_case_ratio": 0,
+    "style_type_hint_density": 0,
+    "style_docstring_density": 0,
+    "style_whitespace_density": 0,
+    "style_blank_line_ratio": 0,
+    "style_indent_depth_variance": 0,
+    "style_avg_intertoken_spaces": 0,
+    "lex_n_tokens": 0,
+    "lex_n_unique_tokens": 0,
+    "lex_zipf_alpha": 971896,
+    "lex_heaps_beta": 968681,
+    "commit_interval_seconds": 1148
+  }
+}

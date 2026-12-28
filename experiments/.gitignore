@@ -1,0 +1,9 @@
+/data/
+/results/
+/.venv/
+__pycache__/
+*.py[cod]
+*.duckdb
+*.duckdb.*
+*.parquet
+*.ubj

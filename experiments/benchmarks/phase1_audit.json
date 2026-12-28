@@ -1,0 +1,69 @@
+{
+  "revision": "68ed5f4b80d27a9e057fc57567f38bd322ac73ec",
+  "duckdb": "2.0.1",
+  "files": {
+    "repository": {
+      "bytes": 167251,
+      "sha256": "5b76717c39be1cada097d680aa0fcecd03611aa52ae05ef7f1d1e0e1e8b34192"
+    },
+    "pull_request": {
+      "bytes": 16855612,
+      "sha256": "08f520b5ef36b6281f82090db09ac14aefc3534ee113886e7bc85131fd8d214c"
+    },
+    "human_pull_request": {
+      "bytes": 4387171,
+      "sha256": "910238f8fe5deb544ae82be343232ff6838f271f3de4b4e4787a515336a91248"
+    },
+    "pr_commits": {
+      "bytes": 8314097,
+      "sha256": "339228e250d420cd20ffe4b90583d57040263427ea605c1c039631b8ca2bfb4f"
+    },
+    "pr_commit_details": {
+      "bytes": 485214032,
+      "sha256": "28efcc5b23c657fad8aa3da374fad40d164934e5aeefc5e23ad55ec69a592836"
+    }
+  },
+  "checks": {
+    "repository": 2807,
+    "pull_request": 33596,
+    "human_pull_request": 6618,
+    "pr_commits": 88576,
+    "pr_commit_details": 711923,
+    "unique_repo_urls": 2807,
+    "unique_input_ids": 40214,
+    "conflicting_commit_keys": 0,
+    "excluded": 16,
+    "samples": 40198,
+    "no_repo_url": 0,
+    "agent": 33580,
+    "unknown_agent_repo": 0,
+    "unknown_human_repo": 49,
+    "human_has_commits": 0,
+    "shared_repos": 810,
+    "shared_agent": 9739,
+    "shared_human": 6569,
+    "distinct_commits_within_pr": 88564,
+    "missing_message": 1,
+    "at_limit": 227,
+    "unmatched_commits": 0,
+    "orphan_commits": 0,
+    "orphan_details": 0,
+    "detail_join_rows": 711923,
+    "repeated_file_keys": 62,
+    "different_file_records": 39,
+    "null_filename": 5132,
+    "missing_file_patch": 65070,
+    "source_counts": {
+      "Devin": 4822,
+      "Copilot": 4967,
+      "Claude_Code": 458,
+      "Human": 6618,
+      "OpenAI_Codex": 21793,
+      "Cursor": 1540
+    },
+    "pr_samples_export_diff": 0,
+    "shared_pr_samples_export_diff": 0,
+    "conflicting_pr_urls": 56,
+    "non_conflicting_rows": 40086
+  }
+}
